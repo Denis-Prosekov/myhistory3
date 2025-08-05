@@ -1,0 +1,30 @@
+1.   Стили для блоков
+
+Создание
+index.html
+<div id="block"></div>
+main.css
+#block {
+    background: red;
+    height: 200px;
+    width: 100%;
+    border: 2px solid
+}
+Получается красный прямоугольник
+
+border - обводка вокруг прямоугольника
+border-left: 7px dotted silver;
+border-left - обводка слева. 7 px - толщина обводки. dotted silver - цвет.
+border-top-style (есть другое):
+top - верхняя линия
+border-radius: - закругление
+opacity: 0.5; - прозрачность
+margin: 20px; - отступы картинок и графических элементов
+padding: - отступы строк
+Удаление лишних отступов
+* {
+   margin: 0;
+   padding: 0;
+}
+В начале main.css
+display: - принимает форму с текстом

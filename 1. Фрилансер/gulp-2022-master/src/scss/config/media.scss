@@ -1,0 +1,372 @@
+$wh: #fff;
+@media screen and (max-width: 1920px) {
+    .wrapper {
+        .header {
+            position: relative;
+        }
+    }
+}
+@media screen and (max-width: 1024px) {
+    .wrapper {
+        .header {
+            position: relative;
+        }
+        .work p {
+            max-width: 255px;
+        }
+        .project__txt {
+            & .line {
+                justify-content: flex-start;
+                margin: 0 20px 0 0;
+            }
+            & p {
+                max-width: 355px;
+            }
+        }
+    }
+}
+@media screen and (max-width: 850px) {
+    .wrapper {
+        .project h3 {
+            margin: 46px 0 40px 0;
+        }
+        .work {
+            .work__list {
+                justify-content: space-around;
+                max-width: 740px;
+                width: 100%;
+            }
+            .work__list div {
+                margin: 15px 0;
+                width: 28%;
+            }
+        }
+    }
+}
+@media screen and (max-width: 768px) {
+    .wrapper {
+        .foot {
+            padding: 47px 0 50px 0;
+            .foot__form {
+                padding: 39px 19px 47px 14px;
+                & input {
+                    width: 100%;
+                }
+            }
+            .foot__contact {
+                margin: 50px 0 0 0;
+                width: 330px;
+                & > div:nth-child(1) {
+                    width: 330px;
+                }
+            }
+        }
+        .project {
+            padding: 47px 0;
+            & h2 {
+                margin-bottom: 49px;
+            }
+        }
+        .work {
+            padding: 63px 0 33px 0;
+            &__area .line:nth-child(2) {
+                margin-bottom: 0;
+            }
+            & h2 {
+                margin-bottom: 60px;
+            }
+            .work__list div {
+                width: 210px;
+            }
+        }
+        .Freelander__info {
+            padding: 0 0 70px 0;
+            &-area {
+                flex-direction: column-reverse;
+                & img {
+                    width: 270px;
+                    height: 270px;
+                    margin-bottom: 20px;
+                }
+            }
+            .Freelander__info-txt {
+                text-align: center;
+            }
+        }
+        .head {
+            padding: 40px 0 38px 0;
+        }
+    }
+}
+@media screen and (max-width: 480px) {
+    .wrapper {
+        .work {
+            .work__list {
+                & div {
+                    width: 270px;
+                    margin: 0 auto 30px 0;
+                }
+                & p {
+                    max-width: 270px;
+                }
+            }
+        }
+        .head {
+            .head__link {
+                width: 100px;
+            }
+        }
+        .foot {
+            padding: 47px 0;
+            .foot__form {
+                margin: 0 auto 35px auto;
+            }
+            &__area {
+                width: auto;
+            }
+            & h2 {
+                font-size: 27px;
+                line-height: 22px;
+                margin: 0 0 48px 0;
+                text-align: center;
+            }
+            & h3 {
+                font-size: 16px;
+                line-height: 21px;
+            }
+            .foot__contact_social {
+                margin: 35px 0 39px 0;
+                & span {
+                    font-size: 18px;
+                    line-height: 21px;
+                    margin: 0 0 12px 0;
+                }
+                & .line span {
+                    font-size: 14px;
+                    line-height: 16px;
+                }
+                & .line {
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 18px;
+                    color: $wh;
+                    width: 50%;
+                }
+                & .line span {
+                    // padding: 6.5px 0;
+                }
+            }
+            .foot__contact {
+                margin: 0;
+                .foot__contact_link {
+                    margin: 0 0 26px 0;
+                }
+            }
+        }
+        .project {
+            .project__txt {
+                & .wrap .line:nth-child(2) {
+                    margin: 33px 0;
+                }
+                & > .line:nth-child(3) {
+                    margin: 0;
+                }
+            }
+        }
+    }
+}
+@media screen and (max-width: 425px) {
+    .wrapper {
+        .project__txt-work {
+            div:nth-child(2) {
+                p {
+                    max-width: 300px;
+                }
+            }
+        }
+        .foot__grid {
+            grid-template-columns: minmax(20px, 1fr) minmax(260px, 927px) minmax(
+                    20px,
+                    1fr
+                );
+        }
+    }
+}
+@media screen and (max-width: 375px) {
+    .wrapper {
+        .work {
+            & h3 {
+                font-size: 18px;
+                padding: 22px 0 10px 0;
+            }
+            & p {
+                font-size: 14px;
+                max-width: 236px !important;
+            }
+            .work__list {
+                &:nth-child(2) {
+                    div:nth-child(1) {
+                        p {
+                            max-width: 260.18px !important;
+                        }
+                    }
+                }
+                :nth-child(3) div:nth-child(3) {
+                    margin: 0 auto 0 0 !important;
+                }
+            }
+        }
+        h2 {
+            font-size: 19px;
+            line-height: 22px;
+        }
+        .Freelander__info {
+            &-area img {
+                width: 113px;
+                height: 113px;
+                margin-bottom: 20px;
+            }
+            .Freelander__info-txt {
+                & span {
+                    font-size: 16px;
+                    line-height: 27px;
+                }
+                & h1 {
+                    font-size: 24px;
+                    line-height: 28px;
+                    margin: 10px 0 15px 0;
+                }
+                & p {
+                    font-size: 14px;
+                    line-height: 140%;
+                    max-width: 230px;
+                    text-align: center;
+                    display: block;
+                    margin-bottom: 34px;
+                    br {
+                        display: block;
+                    }
+                }
+                & button {
+                    font-size: 10px;
+                    line-height: 12px;
+                    padding: 14px 25px;
+                    background: linear-gradient(
+                        180deg,
+                        #fdde76 0%,
+                        #ffbb01 100%
+                    );
+                    box-shadow: 0px 4px 0px #b68500;
+                    border-radius: 5px 5px 10px 10px;
+                    text-transform: uppercase;
+                    width: 231px;
+                    height: 44px;
+                }
+            }
+        }
+        .foot {
+            h2 {
+                font-size: 19px;
+                line-height: 22px;
+            }
+            & h3 {
+                font-size: 15px;
+                line-height: 140%;
+                padding: 0 9.1px 0 0;
+                margin: 0;
+                width: 240px;
+                text-align: center;
+                display: block;
+            }
+            .foot__contact > div:nth-child(1) {
+                display: block;
+            }
+            .foot__contact > div:nth-child(1) > div:nth-child(2) {
+                margin-top: 35px;
+            }
+            .foot__form {
+                width: 253px;
+                height: 387px;
+                padding: 39px 19px 47px 14px;
+                margin: 0 auto 58px auto;
+                box-shadow: -3px 6px 0px #ffc41d;
+                & input:nth-child(3) {
+                    width: 220px;
+                    font-size: 10px;
+                    line-height: 28px;
+                    padding: 15px 7px;
+                    margin: 36px 0 0 0;
+                    height: 53px;
+                }
+                & input:nth-child(1) {
+                    margin: 27px 0 17px 0;
+                }
+            }
+            .foot__contact {
+                & > span {
+                    font-size: 15px !important;
+                    line-height: 18px !important;
+                }
+                & h4 {
+                    font-size: 18px;
+                    line-height: 21px;
+                    margin-bottom: 12px;
+                }
+                & span {
+                    font-size: 14px;
+                    line-height: 16px;
+                    display: block;
+                }
+                .foot__contact_social .line {
+                    display: block;
+                }
+            }
+        }
+        .project {
+            .project__slider {
+                padding: 40px 0 0 0;
+            }
+            & p {
+                font-size: 14px;
+                line-height: 150%;
+                max-width: 210px!important;
+            }
+            .project__txt .line div div span:nth-child(2) {
+                font-size: 14px;
+                line-height: 16px;
+            }
+            & h3 {
+                font-size: 18px;
+                line-height: 27px;
+            }
+            img[src="../src/images/project-img.png"] {
+                width: 250px;
+                height: 198px;
+            }
+            .project__txt_work {
+                width: auto;
+            }
+            .project__txt > .line:nth-child(3) div svg {
+                margin: 0 16px 190px 0;
+            }
+        }
+    }
+}
+@media screen and (max-width: 320px) {
+    .wrapper {
+        .foot {
+            .foot__form {
+                & input:nth-child(3) {
+                    padding: 14px 20px 14px 20px;
+                }
+                & input {
+                    width: 220px;
+                    padding: 18px 5% 18px 51px;
+                }
+            }
+            .foot__contact > div:nth-child(1) {
+                width: 270px;
+            }
+        }
+    }
+}

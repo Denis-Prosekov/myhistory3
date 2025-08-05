@@ -1,0 +1,48 @@
+{
+  "type": "module",
+  "name": "gulp__2025",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "gulp build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@babel/cli": "^7.26.4",
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "autoprefixer": "^10.4.20",
+    "browser-sync": "^3.0.3",
+    "del": "^8.0.0",
+    "gulp": "^5.0.0",
+    "gulp-babel": "^8.0.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-dart-sass": "^1.1.0",
+    "gulp-htmlclean": "^2.7.22",
+    "gulp-if": "^3.0.0",
+    "gulp-plumber": "^1.2.1",
+    "gulp-postcss": "^10.0.0",
+    "gulp-rename": "^2.0.0",
+    "gulp-ttf2woff2": "^5.0.0",
+    "gulp-typescript": "^6.0.0-alpha.1",
+    "htmlnano": "^2.1.1",
+    "postcss": "^8.4.49",
+    "postcss-cli": "^11.0.0",
+    "sass": "^1.83.0",
+    "through2": "^4.0.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "fast-glob": "^3.3.2",
+    "fs-extra": "^11.2.0",
+    "imagemagick-cli": "^0.5.0",
+    "jimp": "^1.6.0",
+    "normalize.css": "^8.0.1",
+    "sharp": "^0.33.5",
+    "woff2": "^1.0.0"
+  }
+}

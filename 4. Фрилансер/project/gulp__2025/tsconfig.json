@@ -1,0 +1,22 @@
+// для продакшена
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "esnext", 
+    "moduleResolution": "node",
+    "strict": false, // Отключаем строгий режим для упрощения
+    "esModuleInterop": true,
+    "declaration": false,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "dist/ts",
+    "rootDir": "./src/ts",
+    "resolveJsonModule": true,
+    "noImplicitAny": false, // Отключаем неявные any
+    "types": ["@playwright/test", "node"],
+    "lib": ["es6", "dom"],
+    "sourceMap": false
+  },
+  "include": ["src/ts/**/*.ts"],
+  "exclude": ["dist", "eslint.config.*.js"]
+}

@@ -1,0 +1,17 @@
+// переменные
+@use './variables/mixins_extend.scss' as *;
+@use './variables/base.scss' as *;
+@use './variables/variables.scss' as *;
+@use './variables/normalize.css' as *;
+// стили
+@use './variables/pages/header.scss' as *;
+@use './variables/pages/footer.scss' as *;
+@use './variables/pages/Freelancer__info.scss' as *;
+@use './variables/pages/project.scss' as *;
+@use './variables/pages/work.scss' as *;
+// медиа запросы
+@use './variables/media/media.scss' as *;
+
+.none {
+  display: none;
+}

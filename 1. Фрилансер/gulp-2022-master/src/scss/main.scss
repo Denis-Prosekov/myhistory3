@@ -1,0 +1,44 @@
+@use "sass:math";
+
+/**
+* Подключение шрифтов локально из папки "./src/fonts"
+*/
+
+/** Подключение переменных */
+
+/**
+* Подключение sass function и mixins и extends стилей
+*/
+
+/** Обнуление */
+
+/**
+* Библиотеки
+* раскомментировать для использования
+*/
+// @import 'libs/aos';
+// @import 'libs/swiper';
+
+/**
+* Подключение custom scrollbar для всего сайта
+*/
+
+/**
+* Общие параметры, шаблоны(заготовки) и вспомогательные классы
+*/
+
+/**
+* БЕМ блоки используемые во всё проекте
+*/
+
+/**
+* Подключение стилей отдельных блоков и секций
+*/
+@import "config/fonts";
+@import "config/mixins";
+@import "config/normalize";
+@import "config/vars";
+@import "config/style";
+@import "config/media";
+
+@import "components/main";

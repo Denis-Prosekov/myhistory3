@@ -1,0 +1,369 @@
+@import "../config/mixins";
+@mixin txt() {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #fff;
+}
+//
+h3 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #fff;
+}
+h2 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 42px;
+    color: $wh;
+    margin-bottom: 84px;
+}
+hr {
+    border: none;
+    height: 00.01px;
+}
+//
+.head {
+    padding: 50px 0 105px 0;
+    &__grid {
+        display: grid;
+        grid-template-columns: minmax(32px, 1fr) minmax(260px, 936px) minmax(
+                32px,
+                1fr
+            );
+        grid-template-areas: "1 area 2";
+    }
+    &__area {
+        grid-area: area;
+    }
+    &__link {
+        width: 131px;
+    }
+}
+.head__bg {
+    background: linear-gradient(
+        0.01deg,
+        #000000 0.1%,
+        rgba(24, 24, 35, 0.99993) 95.44%
+    );
+    // background: linear-gradient(
+    //     0.01deg,
+    //     #000000 0.1%,
+    //     rgba(0, 0, 0, 0.77) 95.44%
+    // );
+    // background-image: url(/gulp-2022-master/src/images/hero-bg.png);
+    // background-size: 100% 526px;
+}
+//
+.Freelander__info {
+    padding: 0 0 155px 0;
+    &-grid {
+        display: grid;
+        grid-template-columns: minmax(15px, 1fr) minmax(290px, 935px) minmax(
+                15px,
+                1fr
+            );
+        grid-template-areas: "1 area 2";
+    }
+    &-area {
+        grid-area: area;
+    }
+}
+.Freelander__info-txt {
+    & span {
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 28px;
+        color: #ffbb01;
+        margin: 0;
+    }
+    & h1 {
+        font-size: 50px;
+        font-weight: 700;
+        line-height: 58px;
+        color: $wh;
+        margin: 14px 0 20px 0;
+    }
+    & p {
+        @include txt();
+        margin: 0 0 38px 0;
+        max-width: 420px;
+        br {
+            display: none;
+        }
+    }
+    & button {
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 14px;
+        color: #2e2e30;
+        padding: 24px 41px;
+        background: linear-gradient(180deg, #fdde76 0%, #ffbb01 100%);
+        box-shadow: 0px 4px 0px #b68500;
+        border-radius: 5px 5px 10px 10px;
+        text-transform: uppercase;
+        width: 285px;
+        height: 65px;
+    }
+}
+//
+.work {
+    padding: 64px 0 92px 0;
+    background-color: black;
+    &__grid {
+        display: grid;
+        grid-template-columns: minmax(29px, 1fr) minmax(250px, 936px) minmax(
+                29px,
+                1fr
+            );
+        grid-template-areas: "1 area 2";
+    }
+    &__area {
+        grid-area: area;
+    }
+}
+.work {
+    &__list:nth-child(2) {
+        margin-bottom: 64px;
+    }
+    &__list > div {
+        align-self: start;
+    }
+    & h2 {
+        margin-bottom: 84px;
+    }
+    & h3 {
+        padding: 22px 0 16px 0;
+    }
+    & p {
+        @include txt();
+        max-width: 287px;
+    }
+}
+//
+.project__bg {
+    background: linear-gradient(
+        0deg,
+        #000000 0.1%,
+        rgba(32, 32, 45, 0.999) 100.44%
+    );
+    transform: matrix(1, 0, 0, -1, 0, 0);
+    // background: linear-gradient(0.00deg, rgb(0, 0, 0),rgba(23, 22, 23, 0.5) 95.442%);
+    // background: linear-gradient(0deg, #000000 60%, rgba(0, 0, 0, 0.9) 100.44%);
+}
+.project {
+    padding: 135px 0 108px 0;
+    transform: matrix(1, 0, 0, -1, 0, 0);
+    &__grid {
+        display: grid;
+        grid-template-columns: minmax(32px, 1fr) minmax(260px, 936px) minmax(
+                32px,
+                1fr
+            );
+        grid-template-areas: "1 area 2";
+    }
+    &__area {
+        grid-area: area;
+    }
+    & h2 {
+        margin-bottom: 76px;
+    }
+    &__txt > .line:nth-child(3) div:nth-child(2) span:first-child {
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 21px;
+        color: $wh;
+        display: block;
+        margin: 0 0 7px 0;
+    }
+    &__txt-work div h4:first-child {
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 21px;
+        color: $wh;
+        display: block;
+        margin: 0 0 7px 0;
+    }
+    & &__txt .line div div span:nth-child(2) {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 18px;
+        color: $wh;
+        display: block;
+    }
+    & h3 {
+        margin: 0 0 41px 0;
+    }
+    &__txt_work {
+        width: 370px;
+    }
+    &__txt p {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        color: #fff;
+        max-width: 481px;
+    }
+    &__txt .line p + span {
+        color: $wh;
+    }
+    &__txt svg {
+        margin: 0 16px 0 0;
+    }
+    &__txt > .line:nth-child(2) svg:nth-child(3) {
+        margin: 0 0 50px 0;
+    }
+    &__txt > .line:nth-child(3) {
+        margin: 43px 0 0 0;
+    }
+    &__txt > .line:nth-child(3) div svg {
+        margin: 0 16px 100px 0;
+    }
+    &__slider {
+        margin: 0 auto;
+        width: 110px;
+        padding: 44px 0 0 0;
+    }
+}
+.slider {
+    .slide {
+        display: none;
+        &.active {
+            display: block;
+        }
+    }
+}
+.slider-dots_item {
+    background: rgba(255, 187, 1, 0);
+    width: 10px;
+    height: 10px;
+    border-radius: 50px;
+    border: 2px solid #f9b80b;
+    &.active,
+    &:hover {
+        background-color: #f9b80b;
+    }
+}
+//
+.foot__bg {
+    // background: linear-gradient(0deg, #000000 -90%, rgba(0, 0, 0, 0.8) 98.44%);
+    background-color: #20202d;
+    transform: matrix(1, 0, 0, -1, 0, 0);
+}
+.foot {
+    padding: 57px 0 150px 0;
+    transform: matrix(1, 0, 0, -1, 0, 0);
+    &__grid {
+        display: grid;
+        grid-template-columns: minmax(32px, 1fr) minmax(260px, 927px) minmax(
+                32px,
+                1fr
+            );
+        grid-template-areas: "1 area 2";
+    }
+    &__area {
+        grid-area: area;
+    }
+    & h2 {
+        font-size: 36px;
+        font-weight: 700;
+        line-height: 42px;
+        color: $wh;
+        margin: 0 0 84px 0;
+    }
+    &__form {
+        background-color: $wh;
+        padding: 40px 36px 49px 35px;
+        box-shadow: -5px 5px 0px #ffc41d;
+        border-radius: 5px;
+    }
+    & h3 {
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 28px;
+        color: #000;
+        text-align: center;
+        max-width: 285px;
+        margin: 0 12px;
+    }
+    &__form input:nth-child(1) {
+        margin: 30px 0 17px 0;
+    }
+    &__form input {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 28px;
+        color: #949494;
+        padding: 18px 26% 18px 50px;
+        background: #f8f8f8;
+        box-shadow: inset 0px 3px 10px rgba(199, 199, 199, 0.25);
+        border-radius: 5px;
+        display: block;
+        border: 0;
+        width: 309px;
+        background-repeat: no-repeat;
+        background-position: 20px;
+    }
+    &__form input:nth-child(1) {
+        background-image: url(/gulp-2022-master/src/images/user-icon.svg);
+    }
+    &__form input:nth-child(2) {
+        background-image: url(/gulp-2022-master/src/images/phone-icon.svg);
+    }
+    &__form input:nth-child(3) {
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 14px;
+        color: #2e2e30;
+        padding: 25px 54px 20px 54px;
+        background: linear-gradient(180deg, #fdde76 0%, #ffbb01 100%);
+        box-shadow: 0px 4px 0px #b68500;
+        border-radius: 5px 5px 10px 10px;
+        text-transform: uppercase;
+        margin: 26px 0 0 0;
+        max-width: 309px;
+    }
+    &__contact > div:nth-child(1) {
+        width: 348px;
+    }
+    &__contact h4 {
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 28px;
+        color: $wh;
+        margin: 0 0 15px 0;
+        display: block;
+    }
+    &__contact span {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 18px;
+        color: $wh;
+    }
+    &__contact_social {
+        margin: 53px 0 42px 0;
+    }
+    &__contact_social > span {
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 28px;
+        color: $wh;
+        margin: 0 0 15px 0;
+        display: block;
+    }
+    &__contact_social .line {
+        max-width: 348px;
+    }
+    &__contact_link {
+        max-width: 131px;
+        margin: 0 0 72px 0;
+    }
+    .foot__contact {
+        & > span {
+            color: #a4a4a5;
+        }
+    }
+}
+//
+

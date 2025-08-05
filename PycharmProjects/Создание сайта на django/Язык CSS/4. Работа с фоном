@@ -1,0 +1,24 @@
+1.   Работа с задним фоном. main.css
+    background-color: - обращение к заднему фону
+body {
+    background-color: #000000 / чёрный фон сзади
+}
+
+background-image: - добавление фото
+body {
+    background-image: url("Выбираем картинку > копируем URL адрес > вставляем сюда");
+}
+background-repeat: - сколько раз картинка должна повторяться
+background-repeat: no-repeat;
+no-repeat - не повторяется
+repeat - повторяется
+
+background-position: - показывает где расположить картинку
+background-position: right;
+
+background-size: - растягивает картинку на странице
+background-size: cover;
+
+background-attachment: - фиксирует картинку в определённом месте
+background-attachment: fixed;
+height: 200px;

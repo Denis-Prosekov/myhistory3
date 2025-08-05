@@ -1,0 +1,21 @@
+.head
+    padding: 0px 0px 0px 0px
+    background-color: #000
+    &__grid
+        display: grid
+        grid-template-columns: minmax(32px, 1fr) minmax(255px, 945px) minmax(
+        32px,
+        1fr
+      )
+        grid-template-areas: '1 area 2'
+    &__area
+        grid-area: area
+        margin: 0px 0px 0px 0px
+    &__link
+        margin: 0px 0px 0px 0px
+    ul
+        width: 100px
+    li
+        width: 100px
+        &:hover
+            color: white

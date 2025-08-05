@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- ==== Основные мета-теги ==== -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Test</title>
+        <!-- ==== SEO описание и ключевые слова ==== -->
+        <meta name="description" content="Подробное описание страницы. Минимум 50 символов, максимум — по вкусу. Для SEO.">
+        <meta name="keywords" content="ключевые, слова, для, SEO">
+        <!-- ==== Open Graph (для социальных сетей) ==== -->
+        <meta property="og:title" content="Test">
+        <meta property="og:description" content="Краткое описание страницы для социальных сетей.">
+        <meta property="og:image" content="https://example.com/path/to/image.jpg">
+        <meta property="og:url" content="https://example.com">
+        <meta property="og:type" content="website">
+        <!-- ==== Twitter мета-теги ==== -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Test">
+        <meta name="twitter:description" content="Краткое описание страницы для Twitter.">
+        <meta name="twitter:image" content="https://example.com/path/to/image.jpg">
+        <meta name="twitter:site" content="@username">
+        <!-- ==== Дополнительные мета-теги ==== -->
+        <meta name="robots" content="index, follow">
+        <!-- Разрешает индексацию -->
+        <meta name="google" content="notranslate">
+        <!-- Запрещает автоперевод -->
+        <!-- ==== Canonical-ссылка ==== -->
+        <link rel="canonical" href="https://example.com">
+        <!-- ==== Стили ==== -->
+        <link rel="stylesheet" href="../css/scss/style.min.css">
+        <!-- ==== Svg ==== -->
+        <link rel="stylesheet" href="../images/svg/sprite.svg">
+    </head>
+    <body style="background-repeat: no-repeat;">
+        <div class="head__bg">
+            <div class="container__head">
+                <header role="banner" class="head">
+                    <svg width="102.54" height="27.19" aria-label="gitHub иконка">
+                        <use xlink:href="../images/svg/sprite.svg#logo"></use>
+                    </svg>
+                    <address class="head__link" role="navigation" aria-label="Контакты">
+                        <ul>
+                            <li>
+                                <a href="#" rel="noopener noreferrer">
+                                    <svg width="17.27" height="16.78" aria-label="gitHub иконка">
+                                        <use href="../images/svg/sprite.svg#github"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" rel="noopener noreferrer">
+                                    <svg width="17.27" height="13.73" aria-label="twitter иконка">
+                                        <use href="../images/svg/sprite.svg#twitter"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" rel="noopener noreferrer">
+                                    <svg width="17.27" height="16.78" aria-label="instagram иконка">
+                                        <use href="../images/svg/sprite.svg#instagram"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" rel="noopener noreferrer">
+                                    <svg width="17.27" height="16.78" aria-label="facebook иконка">
+                                        <use href="../images/svg/sprite.svg#facebook"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </address>
+                </header>
+                <section aria-labelledby="Freelancer__info" class="Freelancer">
+                    <div class="Freelancer-txt">
+                        <h2>Фрилансер</h2>
+                        <h1 id="Freelancer__info">Артем Исламов</h1>
+                        <p>
+                            Разрабатываю сайты для малого и среднего бизнеса. У меня можно
+                                      заказать дизайн и верстку небольшого сайта или
+                                        интернет-магазина
+                        </p>
+                        <button type="button" class="consultation" aria-label="Записаться на бесплатную консультацию">
+                            Бесплатная консультация
+                        </button>
+                    </div>
+                    <img loading="lazy" src="../images/webp/hero-avatar.webp" alt="фото Артема Исламова">
+                </section>
+            </div>
+        </div>
+        <main role="main">
+            <div class="work__bg container__work">
+                <section aria-labelledby="work" class="work">
+                    <h2 id="work">Со мной удобно работать</h2>
+                    <div class="work__list">
+                        <div aria-labelledby="work-advantages1">
+                            <svg width="50" height="50" aria-hidden="true">
+                                <use href="../images/svg/sprite.svg#offer-img"></use>
+                            </svg>
+                            <h3 id="work-advantages1">По договору</h3>
+                            <p>
+                                Предоставлю все документы для бухгалтерии: договоры, счета и
+                            акты. Работаю как ИП без НДС.
+                            </p>
+                        </div>
+                        <div aria-labelledby="work-advantages2">
+                            <svg width="49" height="50" aria-hidden="true">
+                                <use href="../images/svg/sprite.svg#deadline-img"></use>
+                            </svg>
+                            <h3 id="work-advantages2">Точно в срок</h3>
+                            <p>
+                                В договоре прописана моя ответственность за срок проекта. Если
+                            просрочу — плачу неустойку.
+                            </p>
+                        </div>
+                        <div aria-labelledby="work-advantages3">
+                            <svg width="50" height="50" aria-hidden="true">
+                                <use href="../images/svg/sprite.svg#agreement-img"></use>
+                            </svg>
+                            <h3 id="work-advantages3">Ценник под вас</h3>
+                            <p>
+                                Если у вас нетиповой проект,
+                                                сделаю рассчет цены за работу и
+                                                объясню, как складывается цена.
+                            </p>
+                        </div>
+                        <div aria-labelledby="work-advantages4">
+                            <svg width="50" height="50" aria-hidden="true">
+                                <use href="../images/svg/sprite.svg#steps-img"></use>
+                            </svg>
+                            <h3 id="work-advantages4">Премежуточные итоги</h3>
+                            <p>
+                                Показываю работу поэтапно, а не в последий момент перед
+                            крайним сроком.
+                            </p>
+                        </div>
+                        <div aria-labelledby="work-advantages5">
+                            <svg width="50" height="50" aria-hidden="true">
+                                <use href="../images/svg/sprite.svg#storage-img"></use>
+                            </svg>
+                            <h3 id="work-advantages5">Хостинг и домен</h3>
+                            <p>
+                                Если мы договорились о цене проекта, в неё входит всё: домен и
+                            хостинг на год + SSL сертификат.
+                            </p>
+                        </div>
+                        <div aria-labelledby="work-advantages6">
+                            <svg width="50" height="50" aria-hidden="true">
+                                <use href="../images/svg/sprite.svg#conversation-img"></use>
+                            </svg>
+                            <h3 id="work-advantages6">Не брошу после сдачи</h3>
+                            <p>
+                                Научу вас или вашего сотрудника пользоваться сайтом, запишу
+                                <br>
+                                видео-инструкции.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="project__bg container__project">
+                <section aria-labelledby="project" class="project">
+                    <h2 id="project">Последние проекты</h2>
+                    <div id="project__carousel"></div>
+                </section>
+            </div>
+        </main>
+        <div class="foot__bg container__foot">
+            <footer role="contentinfo" class="foot">
+                <h2>Свяжитесь со мной</h2>
+                <div class="foot__content">
+                    <div class="foot__form">
+                        <h3>Можете просто оставить заявку, я позвоню вам сегодня</h3>
+                        <form
+                            id="form__footer"
+                            class="form__footer"
+                            action="/"
+                            method="post"
+                            role="form"
+                        >
+                            <svg width="15" height="17.63" aria-label="gitHub иконка">
+                                <use xlink:href="../images/svg/sprite.svg#user-icon"></use>
+                            </svg>
+                            <input
+                                id="foot__username"
+                                placeholder="Ваше имя"
+                                type="text"
+                                name="username"
+                                pattern="^[A-Za-zА-Яа-яЁё\s-]+$"
+                                maxlength="20"
+                                autocomplete="name"
+                                aria-label="Введите ваше имя"
+                                title="Допустимы только буквы, пробел и дефис"
+                                required
+                                inputmode="text "
+                            >
+                            <div class="error-message" aria-live="polite"></div>
+                            <svg width="14.98" height="15" aria-label="gitHub иконка">
+                                <use xlink:href="../images/svg/sprite.svg#phone-icon"></use>
+                            </svg>
+                            <input
+                                id="foot__phone"
+                                placeholder="Ваш телефон"
+                                type="tel"
+                                name="phone"
+                                pattern="^(?:\+7|8)[0-9]{9,15}$"
+                                maxlength="16"
+                                autocomplete="tel"
+                                inputmode="tel"
+                                required
+                                aria-label="Введите ваш номер телефона"
+                                title="Введите номер телефона в формате +7XXXXXXXXXX или 8XXXXXXXXXX"
+                            >
+                            <div class="error-message" aria-live="polite"></div>
+                            <input
+                                type="text"
+                                name="secret"
+                                style="display:none !important"
+                                tabindex="-1"
+                            >
+                            <button
+                                type="submit"
+                                id="consultation"
+                                class="footer__consultation"
+                                role="button"
+                                aria-label="Запросить бесплатную консультацию"
+                            >
+                                Бесплатная консультация
+                            </button>
+                        </form>
+                    </div>
+                    <address class="foot__contact">
+                        <div class="foot__contact-list">
+                            <div>
+                                <h3>Телефон</h3>
+                                <span>+7 999 123 45 67</span>
+                            </div>
+                            <div>
+                                <h3>Почта</h3>
+                                <span>ivanov@mail.ru</span>
+                            </div>
+                        </div>
+                        <div class="foot__contact-social">
+                            <h3>Соцсети</h3>
+                            <ul>
+                                <li>
+                                    <a href="#">t.me/ivanov</a>
+                                </li>
+                                <li>
+                                    <a href="#">vk.me/ivanov</a>
+                                </li>
+                                <li>
+                                    <a href="#">fb.me/ivanov</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <ul class="foot__contact-link">
+                            <li>
+                                <a href="#">
+                                    <svg width="17.27" height="16.78" aria-label="gitHub иконка">
+                                        <use href="../images/svg/sprite.svg#github"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <svg width="17.27" height="13.73" aria-label="twitter иконка">
+                                        <use href="../images/svg/sprite.svg#twitter"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <svg width="17.27" height="16.78" aria-label="instagram иконка">
+                                        <use href="../images/svg/sprite.svg#instagram"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <svg width="17.27" height="16.78" aria-label="facebook иконка">
+                                        <use href="../images/svg/sprite.svg#facebook"></use>
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                        <span>
+                            <a href="#">Политика конфиденциальности</a>
+                        </span>
+                    </address>
+                </div>
+            </footer>
+        </div>
+        <!-- HTML для баннера с cookies -->
+        <div id="cookie-banner" style="position: fixed; bottom: 0; width: 100%; background-color: #333; color: #fff; text-align: center; padding: 10px; display: none;">
+            <p>
+                Мы используем cookies для улучшения работы сайта. Если вы продолжите использовать наш сайт, вы соглашаетесь на использование cookies.
+                <a href="/privacy-policy" style="color: #ffcc00;">Подробнее</a>
+            </p>
+            <button id="accept-cookies" style="background-color: #ffcc00; padding: 5px 10px; border: none; cursor: pointer;">
+                Принять
+            </button>
+            <button id="reject-cookies" style="background-color: #f44336; padding: 5px 10px; border: none; cursor: pointer;">
+                Отклонить
+            </button>
+        </div>
+        <!-- подключения скриптов -->
+        <script type="module" src="../ts/style.js"></script>
+    </body>
+</html>

@@ -1,0 +1,150 @@
+@use 'sass:map';
+// src/scss/_mixins.scss
+
+// Миксин для базового текста
+@mixin base_txt($size, $weight, $line-height, $color: null) {
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $line-height;
+
+  @if $color != null {
+    color: $color;
+  }
+}
+
+/* Пример использования для текста */
+/*
+.class {
+  @include base_txt(14px, 400, 28px);
+}
+*/
+
+// Миксин для стилей кнопок на основе Map
+// Миксин для кнопок
+@mixin button_style($style: 'default') {
+  $button-styles: (
+    'default': (
+      font-size: 12px,
+      font-weight: 700,
+      line-height: 14px,
+      color: #2e2e30,
+      width: 285px,
+      height: 65px,
+      margin: 38px 0 0 0,
+      padding: 24px 41px,
+      background: linear-gradient(180deg, #fdde76 0%, #ffbb01 100%),
+      box-shadow: 0px 4px 0px #b68500,
+      border-radius: 5px 5px 10px 10px,
+      text-transform: uppercase,
+      position: relative,
+      overflow: hidden,
+    ),
+    'media': (
+      font-size: 10px,
+      font-weight: 700,
+      line-height: 12px,
+    ),
+  );
+
+  $styles: map.get($button-styles, $style);
+
+  @each $property, $value in $styles {
+    #{$property}: $value;
+  }
+}
+// Миксин для инпутов
+@mixin input_style($style: 'default') {
+  $input-styles: (
+    'default': (
+      font-size: 14px,
+      font-weight: 400,
+      line-height: 28px,
+      color: #949494,
+      padding: 18px 26% 18px 50px,
+      margin: 0,
+      background: #f8f8f8,
+      box-shadow: inset 0px 3px 10px rgba(199, 199, 199, 0.25),
+      border-radius: 5px,
+      width: 309px,
+      display: block,
+      border: 0,
+      background-position: 20px,
+    ),
+    'media': (
+      font-size: 12px,
+      padding: 12px 20px,
+      width: 100%,
+    ),
+  );
+
+  $styles: map.get($input-styles, $style);
+
+  @each $property, $value in $styles {
+    #{$property}: $value;
+  }
+}
+
+// Анимация появления (fade-in)
+@mixin fade-in($duration: 0.5s, $delay: 0s) {
+  animation: fadeIn $duration $delay ease-in-out;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+// Анимация сдвига по оси X
+@mixin slide-in-x($duration: 0.5s, $delay: 0s) {
+  animation: slideInX $duration $delay ease-in-out;
+}
+
+@keyframes slideInX {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Миксин для создания стилей кнопок на основе Map */
+/*
+.class { //Применяем дефолтные стили ко всем button
+  @include button_style("default");
+  @include button_style("media");
+
+  @include input_style("default");
+  @include input_style("media");
+
+  @include fade-in(1s, 0.2s);
+  @include slide-in-x(1s, 0.2s);
+}
+*/
+
+// Плейсхолдеры для flexbox
+%flex_center_between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+%flex_space_between {
+  display: flex;
+  justify-content: space-between;
+}
+
+%flex_center {
+  display: flex;
+  align-items: center;
+}
+/* Пример использования */
+/*
+.class {
+  @extend %flex_space_between;
+}
+*/

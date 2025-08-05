@@ -1,0 +1,38 @@
+1.   Тэги для сайта
+
+ Шапка
+<html>
+    <body>
+    <div id="header"></div>
+    </body>
+</html>
+div - это описание шапки сайта первой части
+Или     <header>Шапка</header>
+
+ Основная часть сайта
+<html>
+  <body>
+    <main>Основная часть сайта</main>
+  </body>
+</html>
+
+ Боковая часть сайта
+<html>
+  <body>
+      <aside>Боковая часть сайта</aside>
+  </body>
+</html>
+
+Футер
+<html>
+  <body>
+      <footer>Футер</footer>
+  </body>
+</html>
+
+Показывает загрузку
+<progress>
+Скрытый текст, который будет показываться ли при нажатии на выпадающий список
+<details>
+    <summary></summary>
+</details>

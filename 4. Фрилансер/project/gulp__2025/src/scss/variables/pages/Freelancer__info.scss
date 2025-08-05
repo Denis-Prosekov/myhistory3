@@ -1,0 +1,19 @@
+@use '../mixins_extend.scss' as *;
+.Freelancer {
+  padding: 0 0 155px 0;
+
+  grid-area: freelancer__info;
+  @extend %flex_center_between;
+  &-txt {
+    h2 {
+      @include base_txt(24px, 400, 28px, #ffbb01);
+    }
+    p {
+      max-width: 420px;
+      padding-right: 10px;
+    }
+    button {
+      @include button_style('default');
+    }
+  }
+}

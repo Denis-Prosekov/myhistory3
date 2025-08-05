@@ -1,0 +1,18 @@
+@use '../mixins_extend.scss' as *;
+
+.head {
+  padding: 50px 0 105px 0;
+  grid-area: header;
+  @extend %flex_center_between;
+  &__link {
+    width: 131px;
+    height: 18px;
+    ul {
+      @extend %flex_center_between;
+      height: 18px;
+    }
+  }
+}
+.head__bg {
+  background: linear-gradient(0.01deg, #000000 0.1%, rgb(32, 32, 45) 95.44%);
+}

@@ -1,0 +1,64 @@
+@use "sass:map"
+@mixin base_txt($size, $weight, $line-height)
+  font-size: $size
+  font-weight: $weight
+  line-height: $line-height
+
+/* Пример использования для текста*/
+// .class {
+// @include base_txt(14px, 400, 28px)
+// }
+
+@mixin button_style($style)
+  $button-styles: (
+    "default": (
+  padding: 24px 41px,
+  background: linear-gradient(180deg, $yellow-light 0%, $yellow-dark 100%),
+  box-shadow: 0px 4px 0px $brown,
+  border-radius: 5px 5px 10px 10px,
+  text-transform: uppercase,
+  position: relative,
+  overflow: hidden,
+  transition:
+        background-color 0.3s ease
+        transform 0.2s ease,
+    color: get-contrasting-color(linear-gradient(180deg, $yellow-light 0%, $yellow-dark 100%))
+    ),
+    "primary": ( // Пример primary кнопки (можешь добавить свои стили)
+    padding: 12px 24px,
+    background: $white,
+    box-shadow: 0px 4px 0px $brown,
+    border-radius: 4px,
+    text-transform: uppercase,
+    color: #000 // Или тоже использовать get-contrasting-color
+    )
+  )
+  // Получаем стили из Map
+  $styles: map.get($button-styles, $style)
+  @each $property, $value in $styles
+    #{$property}: $value
+
+// Миксин для создания стилей кнопок на основе Map
+// button { //Применяем дефолтные стили ко всем button
+//   @include button_style("default")
+// }
+
+// .button-primary { //Применяем стили к конкретной кнопке
+//   @include button_style("primary")
+// }
+
+%flex_center_between
+  display: flex
+  align-items: center
+  justify-content: space-between
+
+%flex_space_between
+  display: flex
+  justify-content: space-between
+
+/* Пример использования */
+.class
+  @extend %flex_center_between
+
+.class
+  @extend %flex_space_between

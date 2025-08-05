@@ -1,0 +1,10 @@
+1.   Вывод текста на сайт
+
+- Зайти на файл views.py
+
+from django.shortcuts import render
+from django.http import HttpResponce
+
+
+def index(request):
+     return HttpResponce("<h4>hello</h4>")

@@ -1,0 +1,14 @@
+1.   Тэги для подключения css файлов
+
+В тэге head прописываем
+<link rel="stylesheet" href="Прописываем путь к папке с css">
+Папка css > файл main.css "css/main.css"
+
+2.   Тэги для подключения JavaScript
+
+В тэге body
+<script src="js/main.js"></script>
+
+
+
+

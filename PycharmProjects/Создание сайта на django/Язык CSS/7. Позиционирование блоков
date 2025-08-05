@@ -1,0 +1,78 @@
+1.   Способы позиционирования блоков
+index.html
+
+<div id="first" class="block"></div>
+<div id="second" class="block"></div>
+
+main.css
+
+* {
+   margin: 0;
+   padding: 0;
+}
+
+.block {
+   width: 200px;
+   height: 200px;
+   margin: 20px;
+   background: red;
+}
+
+2.   float - расположение объектов
+
+#first {
+   float: left;
+}
+Означает, что первый блок будет прижат к левой стороне
+
+2.   Создание каркаса сайта
+index.html
+<body>
+    <div id="header">Шапка</div>
+    <div id="main">Основная часть</div>
+    <div id="aside">Боков</div>
+    <div id="footer">Футер</div>
+</body>
+Структура сайта
+main.css
+
+* {
+   margin: 0;
+   padding: 0;
+}
+Чтобы не было лишних отступов
+
+#header {
+    width: 100%; Фотография расстягивается на весь экран
+    height: 100px; Высота вверх
+    text-align: center; Текст будет по середине
+    border-bottom: 2px solid silver; Нижнее подчёркивание с серебрянным цветом
+    background: #ccc; На заднем фоне будет серый цвет
+    color: #fff; Цвет текста белый
+}
+Прописали команды для шапки
+
+#footer {
+text-align: center; Текст будет по середине
+    border-bottom: 2px solid silver; Нижнее подчёркивание с серебрянным цветом
+    background: #ccc; На заднем фоне будет серый цвет
+    color: #fff; Цвет текста белый
+}
+
+#main {
+    background: #ccc; На заднем фоне будет серый цвет
+    color: #fff; Цвет текста белый
+}
+
+#aside {
+    width: 100%; Фотография расстягивается на весь экран
+    height: 100px; Высота вверх
+    text-align: center; Текст будет по середине
+}
+
+#footer {
+    height: 100px; Высота вверх
+    text-align: center; Текст будет по середине
+}
+
+
